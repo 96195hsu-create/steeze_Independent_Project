@@ -6,7 +6,7 @@ Class project prototype. It does not sell or book anything.
 
 ## Try it
 
-Open https://96195hsu-create.github.io/steeze/. Nothing to install.
+Open https://96195hsu-create.github.io/steeze_Independent_Project/. Nothing to install.
 
 ## Run it on your own computer
 
