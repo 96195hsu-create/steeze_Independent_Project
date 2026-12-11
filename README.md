@@ -23,7 +23,7 @@ Then open http://localhost:8000.
 - **Prices are not live.** Resort, pass and rental prices were recorded by hand from official pages, with the source and date shown in the app. Check the resort's site before buying.
 - **Sample resorts are examples**, labeled as samples. They are not bookable.
 - **The planner runs on rules, not AI.** The optional "Read with Claude" button only works when the page is opened as a Claude artifact by a signed-in viewer. It will not work on the public site or in a local copy. There is no API key in this repo.
-- **No target users have tested it yet.** Results in the change log are system tests.
+- **It has had one small user test.** Five US college students with fewer than 3 ski trips tried one Pats Peak trip on Dec 11, 2026. That is too few to prove it beats Google. One of them found a cheaper discount ticket that STEEZE does not show. Results in the change log are system tests.
 
 ## Files
 
