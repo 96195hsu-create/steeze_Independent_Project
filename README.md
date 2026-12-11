@@ -2,7 +2,7 @@
 
 A trip planner for college students going skiing or snowboarding in the US for the first time. Type a trip in plain English and STEEZE works out the tickets, gear and total cost.
 
-Class project prototype. It does not sell or book anything.
+By Jessie Hsu. Class project prototype. It does not sell or book anything.
 
 ## Try it
 
