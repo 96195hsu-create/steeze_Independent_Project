@@ -4,9 +4,13 @@ A trip planner for college students going skiing or snowboarding in the US for t
 
 Class project prototype. It does not sell or book anything.
 
-## Run it
+## Try it
 
-No install or build step. From this folder:
+Open https://96195hsu-create.github.io/steeze/. Nothing to install.
+
+## Run it on your own computer
+
+Download this repo, open a terminal in its folder, and run:
 
 ```bash
 python3 -m http.server 8000
@@ -18,7 +22,7 @@ Then open http://localhost:8000.
 
 - **Prices are not live.** Resort, pass and rental prices were recorded by hand from official pages, with the source and date shown in the app. Check the resort's site before buying.
 - **Sample resorts are examples**, labeled as samples. They are not bookable.
-- **The planner runs on rules, not AI.** The optional "Read with Claude" button only works when the page is opened as a Claude artifact by a signed-in viewer. It will not work in a local copy. There is no API key in this repo.
+- **The planner runs on rules, not AI.** The optional "Read with Claude" button only works when the page is opened as a Claude artifact by a signed-in viewer. It will not work on the public site or in a local copy. There is no API key in this repo.
 - **No target users have tested it yet.** Results in the change log are system tests.
 
 ## Files
