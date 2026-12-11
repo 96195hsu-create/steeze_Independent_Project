@@ -1,0 +1,10 @@
+# Workspace generated files
+.DS_Store
+__MACOSX/
+*.log
+.env
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+eval/ai_eval.html
